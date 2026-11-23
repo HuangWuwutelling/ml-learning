@@ -103,6 +103,10 @@ _Avoid_: `真分数`（不说是真是假）、`有效指标`（不说判定从�
 
 **轨迹（execution trace）**: agent 评测里判定的原始素材：模型每一步调了什么工具、参数是什么、
 返回了什么。判定从轨迹里取数才算真指标；只读最终回答、或只数工具调用次数，是拿代理量顶替。
+官方口径（Anthropic《Demystifying evals for AI agents》）：「A transcript (also called a trace or
+trajectory) is the complete record of a trial, including outputs, tool calls, reasoning,
+intermediate results, and any other interactions. For the Anthropic API, this is the full messages
+array at the end of an eval run」——不只评测，排查一次具体出错时该 dump 的也是这份完整记录。
 _Avoid_: `日志`（不说是判定素材）、`调用记录`
 
 **代理量（proxy metric）**: 拿另一个能算的量顶替目标量。例：用「工具调用次数」代替「该调的工具
