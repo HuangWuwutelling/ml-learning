@@ -47,6 +47,7 @@
 > - `gb15618` 源码：[github.com/HuangWuwutelling/gb15618](https://github.com/HuangWuwutelling/gb15618)
 > - `fund-tracker` 源码：[github.com/HuangWuwutelling/fund-tracker](https://github.com/HuangWuwutelling/fund-tracker)
 > - `battle-city` 源码：[github.com/HuangWuwutelling/battle-city](https://github.com/HuangWuwutelling/battle-city)
+> - `boundary-file-maker` 源码：[github.com/HuangWuwutelling/boundary-file-maker](https://github.com/HuangWuwutelling/boundary-file-maker)
 
 ## 仓库边界
 
@@ -187,6 +188,7 @@ RAG、AI Agent、Prompt Engineering、Fine-tuning 等 LLM 工程实践。
 | 24 | 加宽道路不解堵：密度决定速度 | — |
 | 25 | 没有事故高速也会堵车？NaSch 仿真验证密度决定速度 | — |
 | 26 | 同样测出底泥高镉，为什么处置会分出三路？先定数、再定名、最后判源 | `models/sediment_cd_attribution.py` |
+| 27 | 从坐标表到污染地块边界文件，三步生成 | — |
 
 > 另有图件脚本：`models/multi_metal_comparison.py`、`models/multi_metal_spatial.py`（多金属迁移对比与空间分布图）。
 
@@ -215,6 +217,7 @@ RAG、AI Agent、Prompt Engineering、Fine-tuning 等 LLM 工程实践。
 | **环境违法严重程度识别** | QLoRA 微调 Qwen2.5-0.5B，4-bit + LoRA r=16，4GB 显卡可跑；34 条留出集准确率 91.2% | 大模型应用 |
 | **ML Playground** | FastAPI + Gradio 统一演示平台，已登记 15 个算法（`models/` 另有 RNN / Word2Vec / Transformer / AutoEncoder / PSM 未接入 demo） | 演示 |
 | **GB 15618 评价工具** | 农用地土壤污染风险评价，库 + GUI + exe 三种分发 | 行业案例 |
+| **地块边界文件制作工具** | 污染地块边界文件：坐标表转 Shapefile ZIP + 边界图片 JPG，CGCS2000 3 度带，浏览器本地处理；在线版 + 命令行版 | 行业案例 |
 | **瓦力命令行速查** | 微信小程序，Linux/Windows 命令速查（139 条），含语法/示例/说明/类目浏览 | 副线 |
 | LLM Wiki 知识库 | AI 自动构建的环保知识库（YoudaoNote） | 工具 |
 | **fund-tracker** | 个人投资记录工具：4 层架构 + 5 个核心选型（无后端 + Zustand 单 store + 东方财富 JSONP + GitHub Pages + localStorage），纯前端；GitHub Pages 部署；源码在 [外部仓库 HuangWuwutelling/fund-tracker](https://github.com/HuangWuwutelling/fund-tracker) | 工程案例 |
