@@ -31,7 +31,7 @@ try:
 except Exception:  # pragma: no cover - 老 Python 或非标准流
     pass
 
-API = "https://api.firecrawl.dev/v1"
+API = "https://api.firecrawl.dev/v2"
 REPO_ROOT = Path(__file__).resolve().parent.parent
 
 
@@ -62,6 +62,7 @@ def post(path: str, payload: dict, key: str) -> dict:
     import urllib.error
     import urllib.request
 
+    # v1 的 /scrape / /search 已下线（410 ENDPOINT_REMOVED），2026-12-12 迁到 v2
     req = urllib.request.Request(
         f"{API}{path}",
         data=json.dumps(payload).encode("utf-8"),
